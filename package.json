@@ -11,7 +11,7 @@
     "typecheck": "tsc --noEmit",
     "nft:assets": "tsx scripts/nft/build-assets.ts",
     "nft:pin": "tsx scripts/nft/pin-ipfs.ts",
-    "chain:install": "npm --prefix contracts install && npm --prefix server install",
+    "chain:install": "npm --prefix contracts install && npm --prefix server install && npm --prefix functions install",
     "chain:test": "npm --prefix contracts test",
     "chain:deploy": "npm --prefix contracts run deploy:fuji",
     "chain:verify": "npm --prefix contracts run verify:fuji",
@@ -21,7 +21,11 @@
     "local:chain": "npm --prefix contracts run node",
     "local:deploy": "npm --prefix contracts run deploy:local && npm --prefix contracts run seed:local",
     "local:server": "npm --prefix server run start:local",
-    "local:dev": "vite --mode localchain"
+    "local:dev": "vite --mode localchain",
+    "firebase:login": "npx firebase-tools@latest login",
+    "firebase:secret": "npx firebase-tools@latest functions:secrets:set RELAYER_PRIVATE_KEY",
+    "firebase:deploy": "npx firebase-tools@latest deploy --only functions",
+    "firebase:emulate": "npm --prefix functions run build && npx firebase-tools@latest emulators:start --only functions --project demo-window-seat"
   },
   "dependencies": {
     "@fontsource/pixelify-sans": "^5.1.0",

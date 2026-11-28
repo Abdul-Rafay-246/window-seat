@@ -81,6 +81,15 @@ async function main() {
   });
   console.log(`\nSaved deployments/${network.name}.json and updated ${path.relative(ROOT, envFile)}`);
   if (!isLocal) {
+    // Non-secret params for the Firebase claim function (the relayer key goes into Firebase Secret Manager).
+    const fnEnv = updateEnvFile(path.join(ROOT, 'functions', '.env'), {
+      COLLECTION_ADDRESS: collectionAddr,
+      CHAIN_ID: String(chainId),
+      RPC_URL: process.env.FUJI_RPC_URL?.trim() || 'https://api.avax-test.network/ext/bc/C/rpc',
+      ALLOWED_ORIGINS: process.env.CLAIM_ALLOWED_ORIGINS?.trim() || '*',
+      MAX_PER_DAY: process.env.CLAIM_MAX_PER_DAY?.trim() || '250',
+    });
+    console.log(`Updated ${path.relative(ROOT, fnEnv)} for the Firebase claim function`);
     console.log(`Explorer: https://testnet.snowtrace.io/address/${collectionAddr}`);
     console.log('Next: npm run verify:fuji (optional), then start the claim server and the game.');
   }

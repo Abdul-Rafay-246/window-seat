@@ -18,7 +18,7 @@ Controls: ← → or A / D to walk · E / Space / Enter to talk · click the pla
 
 ## Avalanche NFTs and the Bazaar
 
-Postcards and cabin items can be minted as ERC-1155 NFTs on **Avalanche Fuji** (gasless, through a claim server) and traded for AVAX in the in-game **Bazaar** marketplace. Contracts, claim server, NFT art and metadata generator, and deploy scripts are all included. Fill in your wallet keys in `.env` and run `npm run chain:deploy`. Full guide: **[BLOCKCHAIN.md](BLOCKCHAIN.md)**.
+Postcards and cabin items can be minted as ERC-1155 NFTs on **Avalanche Fuji** (gasless, through a claim server) and traded for AVAX in the in-game **Bazaar** marketplace. Contracts, claim server, NFT art and metadata generator, and deploy scripts are all included. Fill in your wallet keys in `.env` and run `npm run chain:deploy`. Full guide: **[BLOCKCHAIN.md](BLOCKCHAIN.md)**. Production deployment (Vercel + Firebase + Fuji): **[DEPLOYMENT.md](DEPLOYMENT.md)**.
 
 ## The loop
 

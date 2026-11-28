@@ -11,7 +11,7 @@ The game still works fully without a wallet. Progress is kept locally, and playe
 | `WindowSeatCollectibles` | `contracts/contracts/` | ERC-1155 collection (180 tokens), ERC-2981 royalties, gasless relayer minting + optional self-claim, one claim per wallet per token |
 | `WindowSeatMarket` | `contracts/contracts/` | Fixed-price AVAX marketplace: list / buy (partial fills) / reprice / cancel, marketplace fee + royalty split, non-custodial |
 | NFT art + metadata | `scripts/nft/` → `public/nft/` | Renders each artifact's pixel art to PNG + metadata JSON; optional IPFS pinning via Pinata |
-| Claim server | `server/` | Small API that mints for players with a relayer wallet, so players pay no gas |
+| Claim API | `functions/` (Firebase) · `server/` (local) | Mints for players with a relayer wallet, so players pay no gas |
 | In-game Bazaar | `src/chain/`, `src/components/Bazaar.tsx` | Wallet connect (Core / MetaMask), Fuji network switch, Mint · My NFTs · Market · My listings |
 
 **Token IDs:** postcards are `1–50` (one per city), and items are `1001–1130` (souvenirs, decorations, furniture, finishes). See `src/chain/tokens.ts`. Only ever *append* new cities or items to the data files, so existing IDs never shift.
@@ -21,7 +21,7 @@ The game still works fully without a wallet. Progress is kept locally, and playe
 1. **A deployer wallet** (Core or MetaMask → create a new account → export its private key). Fund it with free test AVAX from the faucet: https://core.app/tools/testnet-faucet/ (Fuji C-Chain). The faucet may ask for a small mainnet balance or a coupon code.
 2. *(Optional)* **A separate relayer wallet** for the claim server, with a little test AVAX. If you leave it empty, the deployer wallet is used.
 3. *(Optional)* **A Pinata account** (free) if you want metadata on IPFS rather than served from your game's URL.
-4. **Somewhere to host** the game (Vercel / Netlify / any static host) and the claim server (Render / Railway / Fly / a VM).
+4. **Hosting:** Vercel for the game and Firebase (Blaze plan) for the claim API. See **[DEPLOYMENT.md](DEPLOYMENT.md)** for the full production walkthrough.
 
 ## Plug and play: Fuji in 6 commands
 

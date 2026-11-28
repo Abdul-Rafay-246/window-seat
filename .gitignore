@@ -11,3 +11,8 @@ contracts/cache/
 contracts/typechain-types/
 contracts/deployments/localhost.json
 contracts/deployments/hardhat.json
+functions/lib/
+functions/.secret.local
+.firebase/
+firebase-debug.log
+.vercel/
