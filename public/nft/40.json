@@ -1,0 +1,23 @@
+{
+  "name": "Postcard: Mandi Bahauddin",
+  "description": "Wheat, water and the River Jhelum. A market town in the fertile land between the Jhelum and Chenab rivers, fed by canals from the Rasul Barrage.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/40.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Postcard"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "City",
+      "value": "Mandi Bahauddin"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Punjab"
+    }
+  ]
+}

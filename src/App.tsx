@@ -11,9 +11,11 @@ import { Journal } from './components/Journal';
 import { PostcardCollection } from './components/Postcards';
 import { Inventory, CabinUI, Settings, Dialogue, RewardView } from './components/Panels';
 import { Modal } from './components/ui';
+import { Bazaar } from './components/Bazaar';
+import type { Artifact } from './chain/service';
 
 type Screen = 'menu' | 'station' | 'travel' | 'cabin';
-type Panel = null | 'map' | 'journal' | 'postcards' | 'inventory' | 'settings';
+type Panel = null | 'map' | 'journal' | 'postcards' | 'inventory' | 'settings' | 'bazaar';
 const TOD_LABEL = { sunrise: 'Sunrise', morning: 'Morning', afternoon: 'Afternoon', sunset: 'Sunset', night: 'Night' };
 
 export default function App() {
@@ -31,6 +33,8 @@ export default function App() {
   const [progress, setProgress] = useState<{ t: number; from: string; to: string } | null>(null);
   const [fast, setFast] = useState(false);
   const [confirmNew, setConfirmNew] = useState(false);
+  const [bazaarInit, setBazaarInit] = useState<{ tab: 'mint' | 'mine' | 'market' | 'listings'; preselect: Artifact[] }>({ tab: 'market', preselect: [] });
+  const openBazaar = (tab: 'mint' | 'mine' | 'market' | 'listings' = 'market', preselect: Artifact[] = []) => { setBazaarInit({ tab, preselect }); setPanel('bazaar'); };
   const save = useGame((s) => s.save);
   const hasSave = useGame((s) => s.hasSave);
   const settings = useGame((s) => s.settings);
@@ -135,6 +139,7 @@ export default function App() {
                     <HudBtn icon="journal" label="Journal" onClick={() => setPanel('journal')} />
                     <HudBtn icon="postcard" label="Cards" onClick={() => setPanel('postcards')} />
                     <HudBtn icon="bag" label="Items" onClick={() => setPanel('inventory')} />
+                    <HudBtn icon="coin" label="Bazaar" onClick={() => openBazaar('market')} />
                     <HudBtn icon="gear" label="Menu" onClick={() => setPanel('settings')} />
                   </div>
                   <div className="panel dark hint">
@@ -179,11 +184,12 @@ export default function App() {
               </div>
             </Modal>
           )}
-          {screen === 'station' && reward && <RewardView reward={reward} onClose={() => setReward(null)} onCabin={toCabin} />}
+          {screen === 'station' && reward && <RewardView reward={reward} onClose={() => setReward(null)} onCabin={toCabin} onMint={() => { const r = reward; setReward(null); openBazaar('mint', [...(r.postcard ? [{ kind: 'postcard' as const, ref: r.cityId }] : []), ...r.items.map((id) => ({ kind: 'item' as const, ref: id }))]); }} />}
           {panel === 'map' && <RailwayMap onClose={() => setPanel(null)} onTravel={travel} />}
           {panel === 'journal' && <Journal onClose={() => setPanel(null)} />}
           {panel === 'postcards' && <PostcardCollection onClose={() => setPanel(null)} />}
           {panel === 'inventory' && <Inventory onClose={() => setPanel(null)} />}
+          {panel === 'bazaar' && <Bazaar onClose={() => setPanel(null)} initialTab={bazaarInit.tab} preselect={bazaarInit.preselect} />}
           {panel === 'settings' && (
             <>
               <Settings onClose={() => setPanel(null)} />

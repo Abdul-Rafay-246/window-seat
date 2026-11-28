@@ -1,0 +1,23 @@
+{
+  "name": "Postcard: Khanpur",
+  "description": "A junction on the edge of the sands. A railway junction in southern Punjab, where branch lines once headed off into the desert towns.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/35.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Postcard"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "City",
+      "value": "Khanpur"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Punjab"
+    }
+  ]
+}

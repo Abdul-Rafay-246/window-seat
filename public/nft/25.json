@@ -1,0 +1,23 @@
+{
+  "name": "Postcard: Mardan",
+  "description": "The city of hospitality, near a monastery in the clouds. A fertile city of sugarcane and tobacco, near the hilltop Buddhist monastery of Takht-i-Bahi. Its old branch line from Nowshera is a heritage route.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/25.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Postcard"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "City",
+      "value": "Mardan"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Khyber Pakhtunkhwa"
+    }
+  ]
+}

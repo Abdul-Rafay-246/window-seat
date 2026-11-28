@@ -1,0 +1,23 @@
+{
+  "name": "Postcard: Vehari",
+  "description": "White fields of cotton under a wide sky. A cotton-growing district of southern Punjab, where picking season fills the fields with colour, chatter and white bolls.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/48.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Postcard"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "City",
+      "value": "Vehari"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Punjab"
+    }
+  ]
+}

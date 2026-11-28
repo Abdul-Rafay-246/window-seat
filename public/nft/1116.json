@@ -1,0 +1,23 @@
+{
+  "name": "Riverboat Painting",
+  "description": "The braided Indus at dusk.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/1116.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Decoration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "City",
+      "value": "Dera Ismail Khan"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Khyber Pakhtunkhwa"
+    }
+  ]
+}

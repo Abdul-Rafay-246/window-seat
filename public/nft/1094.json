@@ -1,0 +1,23 @@
+{
+  "name": "Balochi Embroidery",
+  "description": "Months of stitches in one panel.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/1094.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Decoration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "City",
+      "value": "Turbat"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Balochistan"
+    }
+  ]
+}

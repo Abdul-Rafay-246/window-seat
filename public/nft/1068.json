@@ -1,0 +1,23 @@
+{
+  "name": "Harappa Painting",
+  "description": "Brick ruins under a wide sky.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/1068.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Decoration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "City",
+      "value": "Sahiwal"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Punjab"
+    }
+  ]
+}

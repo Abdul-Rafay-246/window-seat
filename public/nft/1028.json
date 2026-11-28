@@ -1,0 +1,23 @@
+{
+  "name": "Ajrak Curtains",
+  "description": "Sindhi indigo and madder red.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/1028.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Curtain"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "City",
+      "value": "Tando Adam"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Sindh"
+    }
+  ]
+}

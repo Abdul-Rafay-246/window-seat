@@ -1,0 +1,23 @@
+{
+  "name": "Postcard: Abbottabad",
+  "description": "Pine-scented mornings in the Hazara hills. A green hill town in the Orash Valley, with pine forests, misty mornings, mountain springs and well-loved schools.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/39.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Postcard"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Legendary"
+    },
+    {
+      "trait_type": "City",
+      "value": "Abbottabad"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Khyber Pakhtunkhwa"
+    }
+  ]
+}

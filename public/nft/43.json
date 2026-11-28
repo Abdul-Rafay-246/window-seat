@@ -1,0 +1,23 @@
+{
+  "name": "Postcard: Dera Ismail Khan",
+  "description": "Dates, the Indus, and the gateway to the south. An old river town on the west bank of the Indus, famous for its Dhakki dates, its sohan halwa and its warm Saraiki hospitality.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/43.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Postcard"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "City",
+      "value": "Dera Ismail Khan"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Khyber Pakhtunkhwa"
+    }
+  ]
+}

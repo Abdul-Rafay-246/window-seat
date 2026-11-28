@@ -1,0 +1,23 @@
+{
+  "name": "Margalla Green",
+  "description": "Calm as a capital morning.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/1020.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Wallpaper"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "City",
+      "value": "Islamabad"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Islamabad"
+    }
+  ]
+}

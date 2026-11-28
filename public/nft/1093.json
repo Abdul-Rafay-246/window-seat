@@ -1,0 +1,23 @@
+{
+  "name": "Box of Kech Dates",
+  "description": "The sweetest dates you will ever taste.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/1093.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Souvenir"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "City",
+      "value": "Turbat"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Balochistan"
+    }
+  ]
+}

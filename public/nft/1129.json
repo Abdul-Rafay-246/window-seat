@@ -1,0 +1,23 @@
+{
+  "name": "Gur Jar",
+  "description": "Fresh jaggery, still fragrant.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/1129.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Souvenir"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "City",
+      "value": "Jaranwala"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Punjab"
+    }
+  ]
+}

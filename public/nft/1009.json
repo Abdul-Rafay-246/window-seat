@@ -1,0 +1,15 @@
+{
+  "name": "Model Locomotive",
+  "description": "A tiny diesel with a big whistle.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/1009.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Decoration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    }
+  ]
+}

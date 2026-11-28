@@ -1,0 +1,15 @@
+{
+  "name": "Sleeper Berth",
+  "description": "A proper bed for the overnight runs.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/1006.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Furniture"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    }
+  ]
+}

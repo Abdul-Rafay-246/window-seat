@@ -1,0 +1,23 @@
+{
+  "name": "White Lace",
+  "description": "Lets the morning light in.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/1030.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Curtain"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "City",
+      "value": "Sialkot"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Punjab"
+    }
+  ]
+}

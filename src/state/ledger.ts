@@ -16,6 +16,8 @@ export interface ChainStatus {
   network?: string;
   tokenId?: string;
   txHash?: string;
+  owner?: string;
+  updatedAt?: string;
 }
 
 export interface OwnedCollectible {

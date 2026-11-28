@@ -1,0 +1,23 @@
+{
+  "name": "Pine Cabin",
+  "description": "Smells faintly of the Hazara hills.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/1019.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Wallpaper"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "City",
+      "value": "Abbottabad"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Khyber Pakhtunkhwa"
+    }
+  ]
+}

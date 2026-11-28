@@ -1,0 +1,23 @@
+{
+  "name": "Postcard: Faisalabad",
+  "description": "Eight bazaars, one clock, and the hum of a thousand looms. The 'Manchester of Pakistan', built around a clock tower whose eight bazaars spread out like the Union Jack. Textile mills hum day and night.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/3.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Postcard"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "City",
+      "value": "Faisalabad"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Punjab"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Fort Abbas Model",
+  "description": "Desert walls in miniature.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/1102.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Decoration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "City",
+      "value": "Bahawalnagar"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Punjab"
+    }
+  ]
+}

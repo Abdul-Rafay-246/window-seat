@@ -1,0 +1,23 @@
+{
+  "name": "Postcard: Khanewal",
+  "description": "Where the railway lines shake hands. A major railway junction where lines from Karachi, Lahore, Faisalabad and Multan meet. Trains have been changing direction here since 1900.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/30.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Postcard"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "City",
+      "value": "Khanewal"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Punjab"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Wooden Floor",
+  "description": "Polished by a million footsteps.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/1021.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Floor"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    }
+  ]
+}

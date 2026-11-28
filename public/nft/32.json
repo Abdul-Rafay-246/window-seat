@@ -1,0 +1,23 @@
+{
+  "name": "Postcard: Turbat",
+  "description": "Date palms and a fort older than memory. The heart of the Kech valley in Makran, famous for its dates and the ancient mound-fort of Miri Qalat. One of the hottest places on Earth.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/32.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Postcard"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Legendary"
+    },
+    {
+      "trait_type": "City",
+      "value": "Turbat"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Balochistan"
+    }
+  ]
+}

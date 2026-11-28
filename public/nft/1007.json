@@ -1,0 +1,15 @@
+{
+  "name": "Vintage Radio",
+  "description": "Plays old film songs, mostly static.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/1007.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Furniture"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    }
+  ]
+}

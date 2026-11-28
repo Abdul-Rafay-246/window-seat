@@ -1,0 +1,23 @@
+{
+  "name": "Postcard: Kasur",
+  "description": "Sufi songs, fried fish and fragrant methi. Resting place of the Sufi poet Bulleh Shah, and famous for falooda, fried fish and Kasuri methi (fenugreek).\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/22.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Postcard"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "City",
+      "value": "Kasur"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Punjab"
+    }
+  ]
+}

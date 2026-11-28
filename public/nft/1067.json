@@ -1,0 +1,23 @@
+{
+  "name": "Harappan Toy Cart",
+  "description": "A clay cart, 4,000 years old in design.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/1067.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Souvenir"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "City",
+      "value": "Sahiwal"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Punjab"
+    }
+  ]
+}

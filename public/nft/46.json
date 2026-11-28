@@ -1,0 +1,23 @@
+{
+  "name": "Postcard: Khuzdar",
+  "description": "Rugged mountains and turquoise rivers. A highland town of the Jhalawan region, surrounded by folded mountains and the hidden turquoise pools of the Moola valley.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/46.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Postcard"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Legendary"
+    },
+    {
+      "trait_type": "City",
+      "value": "Khuzdar"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Balochistan"
+    }
+  ]
+}

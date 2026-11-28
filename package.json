@@ -8,19 +8,37 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "nft:assets": "tsx scripts/nft/build-assets.ts",
+    "nft:pin": "tsx scripts/nft/pin-ipfs.ts",
+    "chain:install": "npm --prefix contracts install && npm --prefix server install",
+    "chain:test": "npm --prefix contracts test",
+    "chain:deploy": "npm --prefix contracts run deploy:fuji",
+    "chain:verify": "npm --prefix contracts run verify:fuji",
+    "chain:set-base-uri": "npm --prefix contracts run set-base-uri:fuji",
+    "chain:seed": "npm --prefix contracts run seed:fuji",
+    "server": "npm --prefix server start",
+    "local:chain": "npm --prefix contracts run node",
+    "local:deploy": "npm --prefix contracts run deploy:local && npm --prefix contracts run seed:local",
+    "local:server": "npm --prefix server run start:local",
+    "local:dev": "vite --mode localchain"
   },
   "dependencies": {
     "@fontsource/pixelify-sans": "^5.1.0",
     "@fontsource/vt323": "^5.1.0",
+    "ethers": "^6.17.0",
     "phaser": "^3.80.1",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
+    "@napi-rs/canvas": "^0.1.100",
+    "@types/node": "^22.20.7",
     "@types/react": "^18.3.11",
     "@types/react-dom": "^18.3.1",
     "@vitejs/plugin-react": "^4.3.3",
+    "dotenv": "^16.6.1",
+    "tsx": "^4.23.15",
     "typescript": "^5.6.3",
     "vite": "^5.4.10"
   }

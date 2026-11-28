@@ -1,0 +1,15 @@
+{
+  "name": "Railway Green",
+  "description": "Official issue. Very official.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/1029.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Curtain"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    }
+  ]
+}

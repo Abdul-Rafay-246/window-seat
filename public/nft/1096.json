@@ -1,0 +1,23 @@
+{
+  "name": "Sindhi Topi",
+  "description": "Mirror-work cap with a cut-out front.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/1096.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Decoration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "City",
+      "value": "Mirpur Khas"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Sindh"
+    }
+  ]
+}

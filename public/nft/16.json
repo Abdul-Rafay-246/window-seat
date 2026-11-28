@@ -1,0 +1,23 @@
+{
+  "name": "Postcard: Gujrat",
+  "description": "Clay pots, cool fans and old love stories. A city of potters and fan makers on the Chenab, and the setting of the legend of Sohni Mahiwal.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/16.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Postcard"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "City",
+      "value": "Gujrat"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Punjab"
+    }
+  ]
+}

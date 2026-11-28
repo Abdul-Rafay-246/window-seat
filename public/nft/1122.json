@@ -1,0 +1,23 @@
+{
+  "name": "Moola Hills Print",
+  "description": "Folded mountains, turquoise river.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/1122.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Decoration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "City",
+      "value": "Khuzdar"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Balochistan"
+    }
+  ]
+}

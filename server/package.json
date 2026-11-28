@@ -1,0 +1,24 @@
+{
+  "name": "window-seat-claim-server",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Gasless NFT claim relayer for WINDOW SEAT (mints collectibles on Avalanche for players)",
+  "type": "module",
+  "scripts": {
+    "start": "tsx index.ts",
+    "start:local": "cross-env ENV_FILE=.env.localchain tsx index.ts",
+    "dev": "tsx watch index.ts"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.13.4",
+    "express": "^4.21.1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "cross-env": "^7.0.3",
+    "tsx": "^4.19.2"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Ajrak Print",
+  "description": "Block-printed in deep red and indigo.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/1018.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Wallpaper"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "City",
+      "value": "Hyderabad"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Sindh"
+    }
+  ]
+}

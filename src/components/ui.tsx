@@ -20,6 +20,7 @@ const ICONS: Record<string, { c: string; rows: string[] }> = {
   sound: { c: '#2b1f33', rows: ['.........', '....X..X.', '...XX...X', 'XXXXX.X.X', 'XXXXX.X.X', 'XXXXX.X.X', '...XX...X', '....X..X.', '.........'] },
   mute: { c: '#2b1f33', rows: ['.........', '....X....', '...XX.X.X', 'XXXXX..X.', 'XXXXX.X.X', 'XXXXX....', '...XX....', '....X....', '.........'] },
   star: { c: '#e8c25a', rows: ['....X....', '....X....', '...XXX...', 'XXXXXXXXX', '.XXXXXXX.', '..XXXXX..', '..XX.XX..', '.XX...XX.', '.........'] },
+  coin: { c: '#d9a43a', rows: ['...XXX...', '.XXXXXXX.', '.XX...XX.', 'XX.XXX.XX', 'XX.X...XX', 'XX.XXX.XX', '.XX...XX.', '.XXXXXXX.', '...XXX...'] },
   back: { c: '#2b1f33', rows: ['.........', '...X.....', '..XX.....', '.XXXXXXX.', 'XXXXXXXX.', '.XXXXXXX.', '..XX.....', '...X.....', '.........'] },
 };
 const iconCache = new Map<string, string>();

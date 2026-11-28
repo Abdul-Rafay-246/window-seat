@@ -1,0 +1,23 @@
+{
+  "name": "Postcard: Multan",
+  "description": "The city of saints, stories, and blue pottery. One of the oldest living cities in South Asia. Shrines with turquoise tiles, mango orchards, sohan halwa and camel-skin lamps glowing in the bazaar.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/6.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Postcard"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "City",
+      "value": "Multan"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Punjab"
+    }
+  ]
+}

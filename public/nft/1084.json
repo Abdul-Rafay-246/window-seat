@@ -1,0 +1,23 @@
+{
+  "name": "Chinioti Carved Chair",
+  "description": "Every leg carved by hand.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/1084.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Furniture"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "City",
+      "value": "Chiniot"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Punjab"
+    }
+  ]
+}

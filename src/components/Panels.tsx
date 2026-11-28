@@ -45,7 +45,7 @@ export function Inventory({ onClose }: { onClose: () => void }) {
             <div className="title" style={{ fontSize: 22 }}>{ITEM[sel].name}</div>
             <div className="muted">{CAT_LABEL[ITEM[sel].category]}{ITEM[sel].unlock.city ? ` · from ${CITY[ITEM[sel].unlock.city!].name}` : ''}</div>
             <p style={{ margin: '6px 0' }}>{ITEM[sel].desc}</p>
-            {rec && <div className="muted" style={{ fontSize: 15 }}>Collected {new Date(rec.acquiredAt).toLocaleDateString()} · ownership: {rec.chain.status}</div>}
+            {rec && <div className="muted" style={{ fontSize: 15 }}>Collected {new Date(rec.acquiredAt).toLocaleDateString()} · {rec.chain.status === 'minted' ? `NFT on ${rec.chain.network ?? 'Avalanche'}` : rec.chain.status === 'pending' ? 'minting…' : 'not yet minted (open the Bazaar to mint)'}</div>}
           </div>
         )}
       </div>
@@ -180,7 +180,7 @@ export function Dialogue({ cityId, mode, onChallenge, onClose, onAbout }: { city
 }
 
 // ---------------------------------------------------------------- REWARD
-export function RewardView({ reward, onClose, onCabin }: { reward: Reward; onClose: () => void; onCabin: () => void }) {
+export function RewardView({ reward, onClose, onCabin, onMint }: { reward: Reward; onClose: () => void; onCabin: () => void; onMint?: () => void }) {
   const c = CITY[reward.cityId];
   useEffect(() => { audio.postcard(); }, []);
   return (
@@ -214,6 +214,7 @@ export function RewardView({ reward, onClose, onCabin }: { reward: Reward; onClo
         <div className="row center">
           <Btn variant="primary" onClick={onClose}>Continue</Btn>
           {reward.items.length > 0 && <Btn variant="gold" onClick={onCabin}>Decorate my cabin</Btn>}
+          {onMint && !reward.replay && <Btn onClick={onMint}>Mint as NFTs</Btn>}
         </div>
       </div>
     </Modal>

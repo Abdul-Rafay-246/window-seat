@@ -1,0 +1,15 @@
+{
+  "name": "Carved Tea Table",
+  "description": "Room for more cups.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/1010.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Furniture"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "River Stone Stack",
+  "description": "Balanced on the bank of the Moola.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/1121.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Souvenir"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "City",
+      "value": "Khuzdar"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Balochistan"
+    }
+  ]
+}

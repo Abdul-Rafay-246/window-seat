@@ -1,0 +1,23 @@
+{
+  "name": "Postcard: Tando Adam",
+  "description": "A cotton town on the main line north. A market town of lower Sindh known for cotton ginning and its handloom textiles, on the main line north of Hyderabad.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/49.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Postcard"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "City",
+      "value": "Tando Adam"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Sindh"
+    }
+  ]
+}

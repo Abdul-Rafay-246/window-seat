@@ -3,7 +3,7 @@ import { CITY, START_CITY, DEMO, TOTAL } from '../data/cities';
 import { ITEMS, ITEM, DEFAULT_CURTAIN, DEFAULT_FLOOR, DEFAULT_WALL } from '../data/items';
 import { findRoute, ROUTES } from '../data/routes';
 import type { RouteDef } from '../data/types';
-import { LocalLedger, OwnedCollectible, makeUid } from './ledger';
+import { LocalLedger, OwnedCollectible, ChainStatus, makeUid } from './ledger';
 
 // ---------------------------------------------------------------------------
 // Game state + persistence (localStorage). Small external store consumed by
@@ -237,6 +237,14 @@ export const actions = {
   },
   setFinish(kind: 'wallpaper' | 'floor' | 'curtain', id: string) {
     setSave((s) => ({ ...s, cabin: { ...s.cabin, [kind]: id } }));
+  },
+  /** Record on-chain status for collectibles (postcards / items) after a mint attempt. */
+  setChainStatus(arts: { kind: 'postcard' | 'item'; ref: string }[], status: ChainStatus['status'], extra: Partial<ChainStatus> = {}) {
+    const key = new Set(arts.map((a) => a.kind + ':' + a.ref));
+    setSave((s) => ({
+      ...s,
+      owned: s.owned.map((o) => (key.has(o.kind + ':' + o.ref) ? { ...o, chain: { ...o.chain, ...extra, status, updatedAt: new Date().toISOString() } } : o)),
+    }));
   },
   updateSettings(patch: Partial<Settings>) {
     state = { ...state, settings: { ...state.settings, ...patch } };

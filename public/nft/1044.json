@@ -1,0 +1,23 @@
+{
+  "name": "Ajrak Hanging",
+  "description": "A block-printed ajrak for the wall.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/1044.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Decoration"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "City",
+      "value": "Hyderabad"
+    },
+    {
+      "trait_type": "Region",
+      "value": "Sindh"
+    }
+  ]
+}

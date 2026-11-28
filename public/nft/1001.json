@@ -1,0 +1,15 @@
+{
+  "name": "Railway Thermos",
+  "description": "Every journey begins with tea.\n\nA collectible from WINDOW SEAT, a pixel-art railway journey across Pakistan.",
+  "image": "http://localhost:5173/nft/1001.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Furniture"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    }
+  ]
+}

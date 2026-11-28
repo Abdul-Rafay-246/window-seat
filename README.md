@@ -16,6 +16,10 @@ npm run build      # production build in dist/
 
 Controls: ← → or A / D to walk · E / Space / Enter to talk · click the platform to walk there · Esc closes windows. Sound starts after the first click.
 
+## Avalanche NFTs and the Bazaar
+
+Postcards and cabin items can be minted as ERC-1155 NFTs on **Avalanche Fuji** (gasless, through a claim server) and traded for AVAX in the in-game **Bazaar** marketplace. Contracts, claim server, NFT art and metadata generator, and deploy scripts are all included. Fill in your wallet keys in `.env` and run `npm run chain:deploy`. Full guide: **[BLOCKCHAIN.md](BLOCKCHAIN.md)**.
+
 ## The loop
 
 Main menu → arrival (camera pulls in as the train stops) → walk to the waiting character → dialogue → puzzle → postcard and souvenirs → decorate the cabin → journal entry → open the map → departure (camera pulls back and the train leaves) → parallax travel through the region's landscapes and landmarks → next station.

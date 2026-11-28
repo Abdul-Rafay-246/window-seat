@@ -1,0 +1,25 @@
+{
+  "name": "window-seat-contracts",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Avalanche smart contracts for WINDOW SEAT: ERC-1155 collectibles + marketplace",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.ts --network localhost",
+    "deploy:fuji": "hardhat run scripts/deploy.ts --network fuji",
+    "verify:fuji": "hardhat run scripts/verify.ts --network fuji",
+    "set-base-uri:fuji": "hardhat run scripts/set-base-uri.ts --network fuji",
+    "seed:local": "hardhat run scripts/seed-market.ts --network localhost",
+    "seed:fuji": "hardhat run scripts/seed-market.ts --network fuji"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@openzeppelin/contracts": "^5.1.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.15",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3"
+  }
+}
