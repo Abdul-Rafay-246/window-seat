@@ -114,7 +114,7 @@ export function CabinUI({ onBack }: { onBack: () => void }) {
 }
 
 // ---------------------------------------------------------------- SETTINGS
-export function Settings({ onClose }: { onClose: () => void }) {
+export function Settings({ onClose, onHelp }: { onClose: () => void; onHelp?: () => void }) {
   const settings = useGame((s) => s.settings);
   const [confirm, setConfirm] = useState(false);
   const slider = (key: 'master' | 'music' | 'sfx' | 'ambience', label: string) => (
@@ -133,6 +133,7 @@ export function Settings({ onClose }: { onClose: () => void }) {
         {slider('sfx', 'Sound effects')}
         <label className="row"><input type="checkbox" checked={settings.muted} onChange={(e) => actions.updateSettings({ muted: e.target.checked })} /> Mute everything</label>
         <label className="row"><input type="checkbox" checked={settings.reducedMotion} onChange={(e) => actions.updateSettings({ reducedMotion: e.target.checked })} /> Reduce camera motion</label>
+        {onHelp && <Btn onClick={onHelp}>How to play</Btn>}
         <div className="panel" style={{ padding: '6px 10px', fontSize: 16 }}>
           <b>Controls</b><br />← → or A / D to walk · E, Space or Enter to talk · click anywhere on the platform to walk there · Esc closes windows.
         </div>

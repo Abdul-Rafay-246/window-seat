@@ -12,10 +12,11 @@ import { PostcardCollection } from './components/Postcards';
 import { Inventory, CabinUI, Settings, Dialogue, RewardView } from './components/Panels';
 import { Modal } from './components/ui';
 import { Bazaar } from './components/Bazaar';
+import { HowToPlay, hasSeenHowToPlay } from './components/HowToPlay';
 import type { Artifact } from './chain/service';
 
 type Screen = 'menu' | 'station' | 'travel' | 'cabin';
-type Panel = null | 'map' | 'journal' | 'postcards' | 'inventory' | 'settings' | 'bazaar';
+type Panel = null | 'map' | 'journal' | 'postcards' | 'inventory' | 'settings' | 'bazaar' | 'help';
 const TOD_LABEL = { sunrise: 'Sunrise', morning: 'Morning', afternoon: 'Afternoon', sunset: 'Sunset', night: 'Night' };
 
 export default function App() {
@@ -67,6 +68,8 @@ export default function App() {
   // Phaser keyboard must not steal keys while UI windows are open
   useEffect(() => { gameApi.lockStation(!!(panel || puzzle || reward || talk)); }, [panel, puzzle, reward, talk, ready]);
   useEffect(() => { if (screen === 'menu') gameApi.menu(); }, []); // eslint-disable-line
+  // first time on a platform: show the How to Play guide once
+  useEffect(() => { if (screen === 'station' && ready && !panel && !talk && !reward && !hasSeenHowToPlay()) setPanel('help'); }, [screen, ready, panel, talk, reward]);
 
   const startNew = () => {
     audio.unlock();
@@ -110,6 +113,7 @@ export default function App() {
               <div className="menu-buttons">
                 <Btn variant="primary" onClick={() => (hasSave ? setConfirmNew(true) : startNew())}>Start Journey</Btn>
                 <Btn onClick={continueGame} disabled={!hasSave}>Continue Journey{hasSave ? ` · ${CITY[save.currentCity].name}` : ''}</Btn>
+                <Btn onClick={() => setPanel('help')}>How to Play</Btn>
                 <Btn onClick={() => setPanel('journal')} disabled={!hasSave}>Travel Journal</Btn>
                 <Btn onClick={() => setPanel('settings')}>Settings</Btn>
               </div>
@@ -189,10 +193,11 @@ export default function App() {
           {panel === 'journal' && <Journal onClose={() => setPanel(null)} />}
           {panel === 'postcards' && <PostcardCollection onClose={() => setPanel(null)} />}
           {panel === 'inventory' && <Inventory onClose={() => setPanel(null)} />}
+          {panel === 'help' && <HowToPlay onClose={() => setPanel(null)} />}
           {panel === 'bazaar' && <Bazaar onClose={() => setPanel(null)} initialTab={bazaarInit.tab} preselect={bazaarInit.preselect} />}
           {panel === 'settings' && (
             <>
-              <Settings onClose={() => setPanel(null)} />
+              <Settings onClose={() => setPanel(null)} onHelp={() => setPanel('help')} />
               {screen !== 'menu' && <div style={{ position: 'absolute', bottom: 16, left: '50%', transform: 'translateX(-50%)' }}><Btn onClick={toMenu}>Return to title screen</Btn></div>}
             </>
           )}
